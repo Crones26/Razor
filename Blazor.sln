@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TODOlist", "TODOlist\TODOli
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Movies", "Movies\Movies.csproj", "{A27A5009-D5AB-487C-B5BA-67E57BEB1243}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorAcademy", "BlazorAcademy\BlazorAcademy.csproj", "{96D0AC40-19D7-4A2B-99A8-0F8E76BD891D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{A27A5009-D5AB-487C-B5BA-67E57BEB1243}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A27A5009-D5AB-487C-B5BA-67E57BEB1243}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A27A5009-D5AB-487C-B5BA-67E57BEB1243}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96D0AC40-19D7-4A2B-99A8-0F8E76BD891D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96D0AC40-19D7-4A2B-99A8-0F8E76BD891D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96D0AC40-19D7-4A2B-99A8-0F8E76BD891D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96D0AC40-19D7-4A2B-99A8-0F8E76BD891D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
