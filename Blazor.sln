@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36203.30
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntroductionToBlazor", "IntroductionToBlazor\IntroductionToBlazor.csproj", "{87E1F8F7-3A6A-4756-ACFF-11DB53B7CD99}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TODOlist", "TODOlist\TODOlist.csproj", "{D8E27ABB-BF85-4DD8-B7BC-4BA8C53B44DB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{87E1F8F7-3A6A-4756-ACFF-11DB53B7CD99}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{87E1F8F7-3A6A-4756-ACFF-11DB53B7CD99}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{87E1F8F7-3A6A-4756-ACFF-11DB53B7CD99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8E27ABB-BF85-4DD8-B7BC-4BA8C53B44DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8E27ABB-BF85-4DD8-B7BC-4BA8C53B44DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8E27ABB-BF85-4DD8-B7BC-4BA8C53B44DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8E27ABB-BF85-4DD8-B7BC-4BA8C53B44DB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
